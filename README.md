@@ -1,5 +1,8 @@
 # 电商 Agent 工程实战 · 课程站点
 
+> 线上地址：https://phs-bitqun.github.io/agent-engineering-bootcamp/
+> 部署方式：GitHub Pages，源为 `main` 分支 `/docs` 目录（由 `dist/` 同步）。
+
 4 周 24 讲的自学体系，静态站点，零框架。
 
 ## 结构
